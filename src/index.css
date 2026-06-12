@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'MILONER';
+    src: url('/fonts/MILONER.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
