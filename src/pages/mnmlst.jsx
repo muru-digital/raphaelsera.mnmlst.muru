@@ -8,7 +8,8 @@ import { HiMapPin } from "react-icons/hi2";
 
 // ─── CONSTANTS ────────────────────────────────────────────────────────────────
 
-const WEDDING_DATE = new Date("2026-04-30T08:00:00");
+const WEDDING_DATE = new Date("2026-07-17T08:00:00");
+const akad_date = "Sabtu, 17 Juli 2025"
 
 const INITIAL_WISHES = [
   { name: "Hartono", status: "Hadir", msg: "Selamat menempuh hidup baru! Semoga selalu bahagia dan dipenuhi keberkahan." },
@@ -153,7 +154,7 @@ function HeroSection() {
           </div>
 
           <div className="flex flex-col">
-            <p className="text-5xl font-primary">30.06.2026</p>
+            <p className="text-5xl font-primary">17.07.2026</p>
             <div className="w-16 h-px bg-black mx-auto my-6" />
             {/* <p className="text-6xl ">2026</p> */}
           </div>
@@ -259,7 +260,7 @@ function WeddingDaySection() {
           <Divider />
         </div>
 
-        <p className="text-2xl font-primary text-stone-900 mb-12">Saturday, 30 April 2026</p>
+        <p className="text-2xl font-primary text-stone-900 mb-12">{akad_date}</p>
 
         <div className="max-w-sm mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -270,7 +271,8 @@ function WeddingDaySection() {
               <p className="text-xs text-stone-400 mt-1">08:00 - Selesai</p>
             </div>
 
-            <div className="text-center">
+            <div className="flex flex-col items-center justify-center">
+              <img src="mnmlst.png" alt="" className="w-7" />
               <p className=" text-xl font-primary text-stone-900">Resepsi</p>
               <p className="text-xs text-stone-400 mt-1">10:00 - Selesai</p>
             </div>
@@ -516,7 +518,7 @@ function FooterSection() {
     <footer className="bg-stone-900 py-12 px-6 text-center">
       <Divider />
       <p className="font-primary text-lg text-stone-50">Raphael & Sera</p>
-      <p className="text-xs text-stone-500 mt-1">Saturday, 16 April 2026</p>
+      <p className="text-xs text-stone-500 mt-1">{akad_date}</p>
       <p className="text-xs text-stone-400 mt-4 tracking-wide">
         Powered By<br />
         <span className="font-semibold text-stone-500">MuRu</span>
